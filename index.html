@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Mansoor Ahmed N G — AI Developer & Data Analyst based in Chennai, India. Building intelligent AI solutions, data dashboards, and modern applications." />
+    <meta name="keywords" content="AI Developer, Data Analyst, LangChain, Power BI, Python, Chennai" />
+    <title>Mansoor Ahmed N G — AI Developer & Data Analyst</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ─── LOADER ─── -->
+    <div id="loader">
+        <div class="loader-inner">
+            <span class="loader-name">MAN</span>
+            <div class="loader-bar">
+                <div class="loader-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ─── CURSOR ─── -->
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+
+    <!-- ─── NAVBAR ─── -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">MAN<span>.</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ─── HERO ─── -->
+    <section id="hero">
+        <canvas id="particle-canvas"></canvas>
+        <div class="hero-glow glow-1"></div>
+        <div class="hero-glow glow-2"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow reveal">Based in Chennai, India</p>
+            <h1 class="hero-name reveal">
+                <span class="name-line">Mansoor</span>
+                <span class="name-line">Ahmed N G</span>
+            </h1>
+            <div class="hero-title-wrap reveal">
+                <span class="hero-title-prefix">I am a&nbsp;</span>
+                <span class="typing-target" id="typed-text"></span>
+                <span class="typing-cursor">|</span>
+            </div>
+            <p class="hero-sub reveal">Building intelligent AI solutions, data dashboards,<br class="br-desk" /> and
+                modern applications.</p>
+            <div class="hero-cta reveal">
+                <a href="./My_resume.pdf" class="btn btn-primary" download target="_blank">
+                    Download Resume
+                </a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+            <div class="hero-socials reveal">
+                <a href="https://github.com/MansoorAhmed-18" class="social-link" aria-label="GitHub" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/mansoor-nagoor-004972282/" class="social-link"
+                    aria-label="LinkedIn" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                    </svg>
+                </a>
+                <a href="https://huggingface.co/Mansoor-ahmed17" class="social-link" aria-label="HuggingFace"
+                    target="_blank">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M11.976 0C5.358 0 0 5.374 0 12.01c0 6.635 5.358 12.008 11.976 12.008 6.617 0 11.976-5.373 11.976-12.008C23.952 5.373 18.593 0 11.976 0zm0 2.13c5.435 0 9.843 4.422 9.843 9.88s-4.408 9.88-9.843 9.88c-5.434 0-9.843-4.422-9.843-9.88s4.409-9.88 9.843-9.88zm-3.44 5.07a1.37 1.37 0 00-1.37 1.374 1.37 1.37 0 001.37 1.373 1.37 1.37 0 001.371-1.373 1.37 1.37 0 00-1.37-1.374zm6.88 0a1.37 1.37 0 00-1.372 1.374 1.37 1.37 0 001.371 1.373 1.37 1.37 0 001.371-1.373 1.37 1.37 0 00-1.37-1.374zm-3.44 4.122c-1.89 0-3.557.965-4.605 2.442a.686.686 0 00.166.953.682.682 0 00.95-.167c.81-1.128 2.09-1.86 3.489-1.86 1.4 0 2.679.732 3.489 1.86a.682.682 0 00.95.167.686.686 0 00.166-.953c-1.048-1.477-2.715-2.442-4.605-2.442z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ─── ABOUT ─── -->
+    <section id="about">
+        <div class="container">
+            <div class="about-grid about-grid-3">
+                <div class="about-photo-col reveal">
+                    <div class="about-photo-wrap">
+                        <img src="mansoor photo.jpeg" alt="Mansoor Ahmed" class="about-photo">
+                        <div class="photo-ring photo-ring-1"></div>
+                        <div class="photo-ring photo-ring-2"></div>
+                        <div class="photo-glow"></div>
+                    </div>
+                </div>
+                <div class="about-left reveal">
+                    <p class="section-eyebrow">Who I am</p>
+                    <h2 class="section-heading">Crafting intelligent<br />experiences with data<br /><em>and AI.</em>
+                    </h2>
+                </div>
+
+            </div>
+            <div class="about-right reveal">
+                <div class="glass-card about-card">
+                    <p class="about-body">I am a Computer Science graduate passionate about Artificial Intelligence,
+                        Data Analytics, and Software Development. I enjoy building AI-powered applications, solving
+                        real-world problems using data, and creating modern digital experiences.</p>
+                    <p class="about-body">My work sits at the intersection of language models, data pipelines, and clean
+                        interfaces — turning raw information into something people can actually use and understand.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-num">4+</span>
+                            <span class="stat-label">Projects Shipped</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">2</span>
+                            <span class="stat-label">Certifications</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">1</span>
+                            <span class="stat-label">Int'l Conference</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── SKILLS ─── -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-eyebrow">What I work with</p>
+                <h2 class="section-heading">Skills &amp; Expertise</h2>
+            </div>
+            <div class="skills-grid">
+
+                <div class="skill-group reveal">
+                    <h3 class="skill-group-title">Programming</h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <div class="skill-icon">Py</div>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">SQL</div>
+                            <span>SQL</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">.NET</div>
+                            <span>ASP.NET</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">H5</div>
+                            <span>HTML</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">CSS</div>
+                            <span>CSS</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">JS</div>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-group reveal">
+                    <h3 class="skill-group-title">AI &amp; Data Science</h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <div class="skill-icon">LC</div>
+                            <span>LangChain</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">GEM</div>
+                            <span>Gemini AI</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">HF</div>
+                            <span>Hugging Face</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">PD</div>
+                            <span>Pandas</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">NP</div>
+                            <span>NumPy</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">MPL</div>
+                            <span>Matplotlib</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-group reveal">
+                    <h3 class="skill-group-title">Tools</h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <div class="skill-icon">BI</div>
+                            <span>Power BI</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">XL</div>
+                            <span>Excel</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">GH</div>
+                            <span>GitHub</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── EXPERIENCE ─── -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-eyebrow">Where I've worked</p>
+                <h2 class="section-heading">Experience</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-connector"></div>
+                    <div class="glass-card timeline-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">Internship</span>
+                        </div>
+                        <h3 class="timeline-role">Data Science Intern</h3>
+                        <p class="timeline-company">Commonwealth Bank</p>
+                        <ul class="timeline-duties">
+                            <li>Performed exploratory data analysis on large financial datasets to surface actionable
+                                insights.</li>
+                            <li>Implemented data anonymization pipelines to comply with privacy requirements.</li>
+                            <li>Designed relational database schemas and optimised query performance.</li>
+                            <li>Built end-to-end analytics workflows to automate reporting processes.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Data Analysis</span>
+                            <span class="tag">Data Anonymization</span>
+                            <span class="tag">Database Design</span>
+                            <span class="tag">Analytics Workflows</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── PROJECTS ─── -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-eyebrow">What I've built</p>
+                <h2 class="section-heading">Selected Projects</h2>
+            </div>
+            <div class="projects-grid">
+
+                <div class="project-card reveal" data-index="01">
+                    <div class="project-img-wrap">
+                        <div class="project-img-placeholder">
+                            <div class="proj-icon">⚡</div>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm btn-glass">GitHub</a>
+                            <a href="#" class="btn btn-sm btn-glass">Live Demo</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-num">01</span>
+                        <h3 class="project-title">AI SQL Query Generator</h3>
+                        <p class="project-desc">Converts natural language questions into accurate SQL queries using
+                            LangChain and Gemini AI — removing the barrier between non-technical stakeholders and their
+                            data.</p>
+                        <div class="project-tech">
+                            <span class="badge">LangChain</span>
+                            <span class="badge">Gemini AI</span>
+                            <span class="badge">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal" data-index="02">
+                    <div class="project-img-wrap">
+                        <div class="project-img-placeholder" style="--ph-hue:260deg">
+                            <div class="proj-icon">🧮</div>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm btn-glass">GitHub</a>
+                            <a href="#" class="btn btn-sm btn-glass">Live Demo</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-num">02</span>
+                        <h3 class="project-title">AI Calculator</h3>
+                        <p class="project-desc">A natural language calculator powered by AI — describe a computation in
+                            plain English and receive accurate results with step-by-step reasoning.</p>
+                        <div class="project-tech">
+                            <span class="badge">LangChain</span>
+                            <span class="badge">Gradio</span>
+                            <span class="badge">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal" data-index="03">
+                    <div class="project-img-wrap">
+                        <div class="project-img-placeholder" style="--ph-hue:150deg">
+                            <div class="proj-icon">🔐</div>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm btn-glass">GitHub</a>
+                            <a href="#" class="btn btn-sm btn-glass">Live Demo</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-num">03</span>
+                        <h3 class="project-title">Password Masking System</h3>
+                        <p class="project-desc">A robust encryption and decryption-based password security application,
+                            demonstrating cryptographic principles applied to real-world credential management.</p>
+                        <div class="project-tech">
+                            <span class="badge">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal" data-index="04">
+                    <div class="project-img-wrap">
+                        <div class="project-img-placeholder" style="--ph-hue:30deg">
+                            <div class="proj-icon">📊</div>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-sm btn-glass">GitHub</a>
+                            <a href="#" class="btn btn-sm btn-glass">Live Demo</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-num">04</span>
+                        <h3 class="project-title">Sales Performance Dashboard</h3>
+                        <p class="project-desc">An interactive Power BI dashboard fed by a MySQL backend — providing
+                            real-time visibility into sales metrics, trends, and team performance.</p>
+                        <div class="project-tech">
+                            <span class="badge">MySQL</span>
+                            <span class="badge">Power BI</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── EDUCATION ─── -->
+    <section id="education">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-eyebrow">My background</p>
+                <h2 class="section-heading">Education</h2>
+            </div>
+            <div class="education-grid">
+
+                <div class="glass-card edu-card reveal featured">
+                    <div class="edu-badge">B.Sc</div>
+                    <div class="edu-body">
+                        <h3>B.Sc Computer Science</h3>
+                        <p class="edu-institution">DG Vaishnav College</p>
+                        <span class="edu-period">2023 – 2026</span>
+                        <div class="edu-highlight">
+                            <span class="highlight-dot"></span>
+                            <p>Presented a paper at an International Conference on Artificial Intelligence in
+                                Automation.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card edu-card reveal">
+                    <div class="edu-badge">12</div>
+                    <div class="edu-body">
+                        <h3>12th Standard</h3>
+                        <p class="edu-institution">Govt ADW HR Sec School</p>
+                    </div>
+                </div>
+
+                <div class="glass-card edu-card reveal">
+                    <div class="edu-badge">10</div>
+                    <div class="edu-body">
+                        <h3>10th Standard</h3>
+                        <p class="edu-institution">Cantonment Board High School</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── CERTIFICATIONS ─── -->
+    <section id="certifications">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-eyebrow">Credentials</p>
+                <h2 class="section-heading">Certifications</h2>
+            </div>
+            <div class="cert-grid">
+                <div class="glass-card cert-card reveal">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" />
+                            <path d="M13 20l5 5 9-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Microsoft Power BI for Beginners</h3>
+                    <p class="cert-issuer">Microsoft</p>
+                </div>
+                <div class="glass-card cert-card reveal">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" />
+                            <path d="M13 20l5 5 9-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Introduction to SQL</h3>
+                    <p class="cert-issuer">Online Certification</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── CONTACT ─── -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-eyebrow">Get in touch</p>
+                <h2 class="section-heading">Let's work together</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-left reveal">
+                    <p class="contact-intro">Have a project in mind or want to explore how AI and data can help your
+                        business? I'd love to hear from you.</p>
+                    <div class="contact-info-item">
+                        <div class="ci-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="ci-label">Email</span>
+                            <a href="mailto:mansoornagoor2006@gmail.com"
+                                class="ci-value">mansoornagoor2006@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="ci-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="ci-label">Location</span>
+                            <span class="ci-value">Chennai, India</span>
+                        </div>
+                    </div>
+                    <div class="hero-socials reveal">
+                        <a href="https://github.com/MansoorAhmed-18" class="social-link" aria-label="GitHub"
+                            target="_blank">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/mansoor-nagoor-004972282/" class="social-link"
+                            aria-label="LinkedIn" target="_blank">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                        <a href="https://huggingface.co/Mansoor-ahmed17" class="social-link" aria-label="HuggingFace"
+                            target="_blank">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M11.976 0C5.358 0 0 5.374 0 12.01c0 6.635 5.358 12.008 11.976 12.008 6.617 0 11.976-5.373 11.976-12.008C23.952 5.373 18.593 0 11.976 0zm0 2.13c5.435 0 9.843 4.422 9.843 9.88s-4.408 9.88-9.843 9.88c-5.434 0-9.843-4.422-9.843-9.88s4.409-9.88 9.843-9.88zm-3.44 5.07a1.37 1.37 0 00-1.37 1.374 1.37 1.37 0 001.37 1.373 1.37 1.37 0 001.371-1.373 1.37 1.37 0 00-1.37-1.374zm6.88 0a1.37 1.37 0 00-1.372 1.374 1.37 1.37 0 001.371 1.373 1.37 1.37 0 001.371-1.373 1.37 1.37 0 00-1.37-1.374zm-3.44 4.122c-1.89 0-3.557.965-4.605 2.442a.686.686 0 00.166.953.682.682 0 00.95-.167c.81-1.128 2.09-1.86 3.489-1.86 1.4 0 2.679.732 3.489 1.86a.682.682 0 00.95.167.686.686 0 00.166-.953c-1.048-1.477-2.715-2.442-4.605-2.442z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-right reveal">
+                    <div class="glass-card contact-form-card">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your name" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…"
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                            <p class="form-success" id="form-success">Message sent — I'll be in touch soon!</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span class="footer-copy">© 2025 Mansoor Ahmed N G. All rights reserved.</span>
+                <div class="hero-socials reveal">
+                    <a href="https://github.com/MansoorAhmed-18" class="social-link" aria-label="GitHub"
+                        target="_blank">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/mansoor-nagoor-004972282/" class="social-link"
+                        aria-label="LinkedIn" target="_blank">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                    </a>
+                    <a href="https://huggingface.co/Mansoor-ahmed17" class="social-link" aria-label="HuggingFace"
+                        target="_blank">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M11.976 0C5.358 0 0 5.374 0 12.01c0 6.635 5.358 12.008 11.976 12.008 6.617 0 11.976-5.373 11.976-12.008C23.952 5.373 18.593 0 11.976 0zm0 2.13c5.435 0 9.843 4.422 9.843 9.88s-4.408 9.88-9.843 9.88c-5.434 0-9.843-4.422-9.843-9.88s4.409-9.88 9.843-9.88zm-3.44 5.07a1.37 1.37 0 00-1.37 1.374 1.37 1.37 0 001.37 1.373 1.37 1.37 0 001.371-1.373 1.37 1.37 0 00-1.37-1.374zm6.88 0a1.37 1.37 0 00-1.372 1.374 1.37 1.37 0 001.371 1.373 1.37 1.37 0 001.371-1.373 1.37 1.37 0 00-1.37-1.374zm-3.44 4.122c-1.89 0-3.557.965-4.605 2.442a.686.686 0 00.166.953.682.682 0 00.95-.167c.81-1.128 2.09-1.86 3.489-1.86 1.4 0 2.679.732 3.489 1.86a.682.682 0 00.95.167.686.686 0 00.166-.953c-1.048-1.477-2.715-2.442-4.605-2.442z" />
+                        </svg>
+                    </a>
+                </div>
+                <button id="back-to-top" aria-label="Back to top">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 15l-6-6-6 6" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
